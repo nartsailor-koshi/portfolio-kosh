@@ -1,0 +1,562 @@
+
+/* works 共通 */
+main{
+padding: 0 30px;
+}
+p{
+letter-spacing: 0.12em;
+}
+.works-page{
+    margin-bottom: 60px;
+    scroll-margin-top: 120px;
+}
+.work-h1{
+    font-size: clamp(3.5rem, 15vw, 7rem);
+    margin: 10px 0 20px;
+}
+.work-h1-bottom{
+    font-size: 20px;
+    margin: -15px 0 30px;
+}
+/* かにおにライン */
+.line-contain{
+    overflow: hidden;
+    padding: 20px 0;
+    margin-bottom: 20px;
+}
+.line-track{
+    display: flex;
+    width: 200%;
+    animation: kani-slide 12s linear infinite;
+}
+.line-group{
+    display: flex;
+    width: 50%;
+    flex-shrink: 0;
+    gap: 0;
+    padding: 0;
+}
+.line-item img{
+    display: block;
+    width: 100%;
+}
+.line-item:nth-child(2){
+    display: none;
+}
+
+
+@keyframes kani-slide{
+    from{
+        transform: translateX(0);
+    }
+    to{
+        transform: translateX(-30%);
+    }
+}
+
+.work-section{
+    margin-bottom: 65px;
+    scroll-margin-top: 120px;
+}
+.work-h2{
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    margin: 30px 0 16px;
+    border-bottom: 2px solid #121212;
+}
+
+
+/* 作品紹介 */
+
+.detail-contain{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 22px;
+    align-items: start;
+}
+.detail-img{
+    aspect-ratio: 6 / 5;
+    border-radius: 16px;
+}
+.detail-info{
+    min-width: 0;
+    padding: 6px 15px;
+}
+.detail-h3{
+    font-size: clamp(1.8rem, 6vw, 3.1rem);
+    line-height: 1.18;
+    padding-bottom: 12px;
+    margin-bottom: 14px;
+    overflow-wrap: break-word;
+}
+.detail-kind{
+    display: inline-block;
+    border: 1px solid #121212;
+    border-radius: 30px;
+    padding: 3px 18px;
+    font-family: "Paytone One", sans-serif;
+    font-size: 0.9rem;
+}
+
+/* 制作データ */
+.data-contain{
+    margin-top: 20px;
+}
+.data-item{
+    display: grid;
+    grid-template-columns: 5.5em 1fr;
+    gap: 8px;
+    border-bottom: 1px solid #b2b0a6;
+    padding: 8px 0;
+}
+.data-name{
+    font-weight: bold;
+}
+.data-text{
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+.data-bottom{
+    padding: 12px 0;
+}
+.data-bottom + .data-bottom{
+    border-top: 1px solid #b2b0a6;
+}
+.data-bottom .data-name{
+    margin-bottom: 8px;
+}
+
+/* カラーパレット */
+.color-contain{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 5px;
+    text-align: center;
+}
+.color-item{
+    min-width: 0;
+}
+.color-item span{
+    display: block;
+    width: 70%;
+    aspect-ratio: 1 / 1;
+    border: 3px solid rgba(20, 20, 20, 0.3);
+    border-radius: 64px;
+    margin-bottom: 4px;
+}
+.color1{
+    background-color: #da6030;
+}
+.color2{
+    background-color: #6b412b;
+}
+.color3{
+    background-color: #d9b07f;
+}
+.color4{
+    background-color: #f8f5ea;
+}
+.color5{
+    background-color: #7a8f63;
+}
+.color-item small{
+    font-family: sans-serif;
+    font-size: clamp(12px, 1.15vw, 12px);
+    white-space: nowrap;
+    margin-left: -25px;
+}
+/* ホームページリンク */
+.site-link{
+    color: #1515ef;
+    text-decoration: underline;
+    transition: 0.3s;
+}
+
+.site-link:hover{
+    background-color: #d4fb2b;
+    color: #121212;
+}
+.site-data{
+    display: grid;
+    grid-template-columns: 5.5em 1fr;
+    gap: 20px;
+    align-items: center;
+}
+
+.site-data .data-name{
+    margin-bottom: 0;
+}
+
+/* 制作範囲 */
+.tag-contain{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+.tag-contain li{
+    border: 1px solid #141414;
+    border-radius: 30px;
+    padding: 3px 12px;
+    font-size: 0.85rem;
+}
+
+/* 画像 */
+.detail-photo{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 0;
+    background-color: #e6e3d8;
+    background-image:
+        linear-gradient(#d3d6ca 1px, transparent 1px),
+        linear-gradient(90deg, #d3d6ca 1px, transparent 1px);
+    background-size: 24px 24px;
+    text-align: center;
+    overflow: hidden;
+}
+.detail-photo img{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.detail-photo p{
+    background-color: #fffdf7;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 7px;
+    margin: 8px;
+    font-size: 0.8rem;
+}
+
+/* 見出し */
+.concept, .design, .review{
+    margin-top: 20px;
+}
+.detail-h4{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 5px 18px;
+    font-family: "Paytone One", sans-serif;
+    font-size: 2.5rem;
+    font-weight: normal;
+    line-height: 1.18;
+    text-align: left;
+    color: #121212;
+    margin-left: 15px;
+}
+/* ターゲット */
+.target-text{
+    min-width: 0;
+    margin-bottom: 40px;
+}
+.target-title{
+    font-size: 16px;
+    font-weight: bold;
+    line-height: 1.5;
+    margin-bottom: 16px;
+}
+.target-text p:last-child{
+    font-size: 15px;
+}
+/* デザインポイント*/
+.concept-text{
+    padding: 10px 15px 30px 15px;
+}
+.concept-word{
+    font-size: clamp(1.3rem, 4.5vw, 2rem);
+    font-weight: bold;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+.concept-word span{
+    background: linear-gradient(transparent 60%, #d4fb2b 60%);
+    padding: 6px 4px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+}
+.concept-text p:last-child{
+    max-width: 680px;
+    font-size: 0.95rem;
+}
+.concept-contain{
+    display: grid;
+    grid-template-columns: 1fr;
+    border: 1px solid #141414;
+    border-radius: 15px;
+    padding: 10px 10px;
+}
+.concept-item{
+    min-width: 0;
+    padding: 30px 20px 0px;
+}
+.concept-item + .concept-item{
+    border-top: 1px solid #121212;
+}
+.concept-item h5{
+    display: inline-block;
+    min-width: 110px;
+    background-color: #d7f67f;
+    border-radius: 20px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 5px 10px;
+    margin-bottom: 16px;
+}
+.detail-list li{
+    list-style: disc;
+    margin-left: 16px;
+    margin-bottom: 5px;
+    font-size: 15px;
+}
+.detail-list li:last-child{
+    margin-bottom: 20px;
+}
+.detail-list li::marker{
+    color: #a6d72c;
+    font-size: 1.3em;
+}
+/* graphic */
+#graphic .color1{
+    background-color: #c3d6e7;
+}
+#graphic .color2{
+    background-color: #fdf1db;
+}
+#graphic .color3{
+    background-color: #e9c45e;
+}
+#graphic .color4{
+    background-color: #eb1819;
+}
+#graphic .color5{
+    background-color: #29774f;
+}
+
+/* reflection */
+.review-contain{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    background-color: #eaf7ba;
+    background-image:
+        linear-gradient(#cbe98a 1px, transparent 1px),
+        linear-gradient(90deg, #cbe98a 1px, transparent 1px);
+    background-size: 20px 20px;
+    border: 2px solid #a6d72c;
+    border-radius: 16px;
+    padding: 30px;
+}
+.review-contain ul{
+    flex: 1 1 240px;
+}
+.review-contain li::marker{
+    color: #121212;
+    font-size: 16px;
+    letter-spacing: 0.15em;
+}
+.review-img{
+    width: 92px;
+    margin-left: auto;
+    object-fit: contain;
+}
+
+/* graphic・illustration */
+.work-ready{
+    border: 1px dashed #141414;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+}
+.btn-top{
+    display: block;
+    width: fit-content;
+    padding: 10px 23px;
+    margin-left: auto;
+    background-color: #d4fb2b;
+    border: 1px solid #141414;
+    border-radius: 30px;
+    font-family: "Paytone One", sans-serif;
+    transition: 0.3s;
+}
+.btn-top:hover{
+    background-color: #1515ef;
+    color: #fffdf7;
+}
+
+/* スマホ ナビ */
+.nav-sp a.active{
+    background-color: #1515ef;
+    color: #fffdf7;
+}
+.sub-nav-li a[aria-current="location"]{
+    color: #1515ef;
+}
+.sub-toggle:focus-visible{
+    outline: 3px solid #1515ef;
+    outline-offset: 3px;
+}
+footer p{
+    letter-spacing: 0em;
+}
+
+/* タブレット */
+@media(min-width: 768px){
+  
+    /* 共通 */
+    .line-item:nth-child(2){
+        display: block;
+    }
+    .works-page, .work-section{
+        scroll-margin-top: 25px;
+    }
+    .work-h1{
+        font-size: clamp(3.5rem, 8.5vw, 7rem);
+    }
+    .line-contain{
+        gap: 15px;
+        margin-bottom: 10px;
+    }
+   
+    /*  見出し */
+    .concept, .design, .review{
+        margin-top: 40px;
+    }
+    .detail-h4{
+        font-size: clamp(2.4rem, 4.2vw, 4rem);
+    }
+    .color-item span{
+        width: 50%;
+        margin-left: 50px;
+    }
+    .color-item small{
+        font-size: 16px;
+        margin-left: 10px;
+    }
+    .concept-contain{
+        grid-template-columns: 1fr 1fr;
+    }
+    .concept-item:nth-child(2){
+        border-top: none;
+    }
+    .concept-item:nth-child(even){
+        border-left: 1px solid #141414;
+    }
+}
+
+/* pc */
+@media(min-width: 1024px){
+
+    /* pc 作品紹介 */
+    .detail-contain{
+        grid-template-columns: 1.7fr 1fr;
+        gap: 26px;
+    }
+    .detail-img{
+        min-width: 100%;
+    }
+    .detail-info{
+        padding: 8px 30px;
+    }
+    .detail-h4{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 5px 18px;
+    font-family: "Paytone One", sans-serif;
+    font-size: 3rem;
+    font-weight: normal;
+    line-height: 1.18;
+    text-align: left;
+    color: #121212;
+    margin-left: 30px;
+}
+    .detail-h3{
+        font-size: clamp(1.7rem, 3vw, 3rem);
+        margin-top: 5px;
+        padding: 20px 0;
+    }
+    .color-item span{
+    display: block;
+    width: 80%;
+    aspect-ratio: 1 / 1;
+    border: 3px solid rgba(20, 20, 20, 0.3);
+    border-radius: 64px;
+    margin: 4px 0 0 5px;
+}
+.color-item small{
+    font-family: sans-serif;
+    font-size: clamp(12px, 1.15vw, 12px);
+    white-space: nowrap;
+    margin-left: -3px;
+}
+
+    /* pc concept */
+    p{
+    padding: 5px 0;
+    }
+    .concept-text{
+        padding-left: 32px;
+        margin-bottom: 20px;
+    }
+    .concept-contain{
+        grid-template-columns: 1fr 1.1fr;
+        padding: 30px;
+    }
+    .concept-item{
+        padding: 20px;
+    }
+    .concept-item:nth-child(2){
+        border-top: none;
+    }
+    .concept-item:nth-child(even){
+        border-left: 1px solid #141414;
+    }
+    .target-text{
+    min-width: 0;
+    margin-top: 0px;
+}
+
+    /* pc design point */
+    .design-contain{
+        grid-template-columns: 1.7fr 1fr;
+        gap: 26px;
+    }
+    .design-img{
+        height: clamp(195px, 19vw, 340px);
+    }
+
+    /* pc reflection */
+    .review-img{
+        width: 150px;
+    }
+}
+/* スクロールアニメーション */
+.fade-up{
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s, transform 0.8s;
+}
+
+.fade-up.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* アニメーションを減らす設定への対応 */
+@media(prefers-reduced-motion: reduce){
+    .fade-up{
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+
+
+

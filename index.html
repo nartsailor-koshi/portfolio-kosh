@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>kosh. | portfolio</title>
+        <meta name="description" content="越田成美のポートフォリオ">
+
+        <!-- font -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Kosugi+Maru&family=Paytone+One&display=swap" rel="stylesheet">
+
+        <link rel="icon" href="images/logo2.png">
+        <link rel="stylesheet" href="css/style.css">
+        <script src="js/script.js" defer></script>
+    </head>
+
+    <body>
+        <div class="back">
+            <!-- header-sp -->
+            <header class="header-sp">
+                <div class="logo-sp">
+                    <a href="#home"><img src="images/logo1.webp" alt="ロゴ"></a>
+                </div>
+
+                <input type="checkbox" id="menu-toggle" aria-label="メニューを開閉">
+                <label for="menu-toggle" class="menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+
+                <nav class="nav-sp">
+                    <ul>
+                        <li><a href="#home"><img src="images/home.png" alt="home">Home</a></li>
+                        <li><a href="#profile"><img src="images/profile.png" alt="profile">Profile</a></li>
+                        <li>
+                            <div class="work-nav-row">
+                                <a href="#works">
+                                    <img src="images/works.png" alt="works">Works
+                                </a>
+                                <button type="button" class="sub-toggle"
+                                    aria-expanded="false"
+                                    aria-label="Worksメニューを開閉">
+                                    ▼
+                                </button>
+                            </div>
+                            <ul class="sub-nav" hidden>
+                                <li class="sub-nav-li"><a href="works.html#webdesign">Web design</a></li>
+                                <li class="sub-nav-li"><a href="works.html#graphic">Graphic</a></li>
+                                <li class="sub-nav-li"><a href="works.html#illustration">Illustration</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#contact"><img src="images/contact.png" alt="contact">Contact</a></li>
+                    </ul>
+                </nav>
+            </header>
+
+            <div class="layout">
+                <!-- header-pc -->
+                <aside class="header-pc">
+                    <div class="paper-nav">
+                        <div class="logo-pc">
+                            <a href="#home">
+                                <img src="images/logo1.webp" alt="ロゴ">
+                                NARUMI<br>KOSHIDA
+                            </a>
+                        </div>
+
+                        <nav class="nav-pc">
+                            <ul>
+                                <li><a href="#home" class="active"><img src="images/home.png" alt=""><span>Home</span></a></li>
+                                <li><a href="#profile"><img src="images/profile.png" alt=""><span>Profile</span></a></li>
+                                    <li>
+                                            <div class="work-nav-row">
+                                                <a href="#works">
+                                                    <img src="images/works.png" alt="works">
+                                                    <span>Works</span>
+                                                </a>
+
+                                                <button type="button" class="sub-toggle"
+                                                    aria-expanded="false"
+                                                    aria-label="Worksメニューを開閉">
+                                                    ▼
+                                                </button>
+                                            </div>
+
+                                            <ul class="sub-nav" hidden>
+                                                <li class="sub-nav-li"><a href="works.html#webdesign"><span>Web design</span></a></li>
+                                                <li class="sub-nav-li"><a href="works.html#graphic"><span>Graphic</span></a></li>
+                                                <li class="sub-nav-li"><a href="works.html#illustration"><span>Illustration</span></a></li>
+                                            </ul>
+                                        </li>
+                                <li><a href="#contact"><img src="images/contact.png" alt=""><span>Contact</span></a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                </aside>
+
+                <main class="content-pc">
+                    <!-- hero -->
+                        <section class="paper hero" id="home">
+                            <div class="hero-contain">
+                                <h1 class="hero-title">
+                                    <img src="images/hero.jpg" alt="KOSH. PORTFOLIO">
+                                </h1>
+
+                                <!-- キラキラ 左 -->
+                                <div class="kirakira kirakira-left">
+                                    <img class="kira1" src="images/kirakira1.webp" alt="">
+                                    <img class="kira2" src="images/kirakira2.webp" alt="">
+                                </div>
+
+                                <!-- キラキラ 右 -->
+                                <div class="kirakira kirakira-right">
+                                    <img class="kira1" src="images/kirakira1.webp" alt="">
+                                    <img class="kira2" src="images/kirakira2.webp" alt="">
+                                </div>
+                            </div>
+                        </section>
+                    <section class="profile" id="profile">
+                        <h2>Profile</h2>
+                        <div class="paper-pro">
+                            <div class="pro-item">
+                                <p class="name">越田 成美</p>
+                                <p class="name-e">Narumi  Koshida</p>
+
+                                <div class="pro-text">
+                                    <p>愛知県豊橋市出身。</p><br>
+                                    <p>短大卒業後、振袖コーディネート販売員兼エステティシャンとして４年、着物販売店のSC店舗の事務員として４年、レストランやホテルへの調理器具、消耗品、引き出物を取り扱う卸問屋で営業事務として２年半勤務しました。</p>
+                                    <p></p><br>
+                                    <p>機能性と遊び心を兼ね備えたデザインを目指しています。</p>
+                                    <p>デザインのことを日々勉強中です！</p>
+                                </div>
+                            </div>
+                            <div class="pro-img">
+                                <div class="kisekae">
+                                    <div class="kisekae-talk">
+                                        <img src="images/fukidashi.webp" alt="ふきだし">
+                                        <p class="talk-text">こんにちは！</p>
+                                    </div>
+                                    <div class="kisekae-contain">
+                                        <img class="kisekae-body" src="images/koshida.webp" alt="越田">
+                                        <img class="kisekae-clothes" src="images/party.webp" alt="">
+                                    </div>
+
+                                    <p class="kisekae-name">越田（ノーマル）</p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="about">
+    <div class="paper-pro">
+
+        <!-- skill -->
+        <div class="pro-item">
+            <h3 class="about-h3"><span class="marker">.skill</span></h3>
+            <p class="about-p">Webクリエイター能力認定試験/HTML5</p>
+            <p class="about-p">エキスパート(2026.12月取得)</p>
+        </div>
+
+        <!-- tool -->
+        <div class="pro-item">
+            <h3 class="about-h3"><span class="marker">.tool</span></h3>
+
+            <p class="tool-header">Illustrator</p>
+            <div class="icon">
+                <div class="icon-item">
+                    <img src="images/checkbox.webp" alt="チェックボックス">
+                </div>
+                <div class="icon-item">
+                    <p class="about-p">チラシ・名刺・イラストの作成</p>
+                </div>
+            </div>
+
+            <p class="tool-header">Photoshop</p>
+            <div class="icon">
+                <div class="icon-item">
+                    <img src="images/checkbox.webp" alt="チェックボックス">
+                </div>
+                <div class="icon-item">
+                    <p class="about-p">色調補正・広告バナーの作成</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+          
+                    <!-- works -->
+                    <section class="works" id="works">
+                        <h2>Works</h2>
+                        <div class="work-contain">
+                            <!-- web 1 -->
+                            <div class="work-item">
+                                <div class="img-contain">
+                                    <img src="images/spiceslow.jpg" alt="spiceslow">
+                                    <a href="works.html" class="btn-work">View more　→</a>
+                                </div>
+
+                                <div class="work-info">
+                                    <div class="work-kind">                                        
+                                        <p><time datetime="2026-10"></time>2026.10</p>
+                                        <p>Web Design</p>
+                                    </div>
+                                    <h3>Cafe Site</h3>
+                                    <div class="work-bottom">
+                                        <p class="work-bottom-item">＃学校課題</p>
+                                        <p class="work-bottom-item">＃架空サイト</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- web 2 -->
+                            <div class="work-item">
+                                <div class="img-contain">
+                                    <img src="" alt="Web作品">
+                                    <a href="works.html" class="btn-work">View more　→</a>
+                                </div>
+
+                                <div class="work-info">
+                                    <div class="work-kind">                                        
+                                        <p><time datetime="2026-10"></time>-</p>
+                                        <p>Web Design</p>
+                                    </div>
+                                    <h3>coming soon</h3>
+                                    <div class="work-bottom">
+                                        <p class="work-bottom-item">＃自主制作</p>
+                                        <p class="work-bottom-item">＃架空サイト</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- graphic-->
+                            <div class="work-item">
+                                <div class="img-contain">
+                                    <img src="images/christmas.jpg" alt="クリスマスポスター">
+                                    <a href="works.html#christmas" class="btn-work">View more　→</a>
+                                </div>
+
+                                <div class="work-info">
+                                    <div class="work-kind">                                        
+                                        <p><time datetime="2026-10"></time>2026.12</p>
+                                        <p>Graphic</p>
+                                    </div>
+                                    <h3>クリスマスポスター</h3>
+                                    <div class="work-bottom">
+                                        <p class="work-bottom-item">＃学校課題</p>
+                                        <p class="work-bottom-item">＃架空ポスター</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- graphic-->
+                            <div class="work-item">
+                                <div class="img-contain">
+                                    <img src="" alt="Web作品">
+                                    <a href="works.html" class="btn-work">View more　→</a>
+                                </div>
+
+                                <div class="work-info">
+                                    <div class="work-kind">                                        
+                                        <p><time datetime="2026-10"></time>-</p>
+                                        <p>Graphic</p>
+                                    </div>
+                                    <h3>coming soon</h3>
+                                    <div class="work-bottom">
+                                        <p class="work-bottom-item">＃自主制作</p>
+                                        <p class="work-bottom-item">＃架空ポスター</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- illustration-->
+                            <div class="work-item">
+                                <div class="img-contain">
+                                    <img src="" alt="Web作品">
+                                    <a href="works.html" class="btn-work">View more　→</a>
+                                </div>
+
+                                <div class="work-info">
+                                    <div class="work-kind">                                        
+                                        <p><time datetime="2026-10"></time>-</p>
+                                        <p>Illustration</p>
+                                    </div>
+                                    <h3>coming soon</h3>
+                                    <div class="work-bottom">
+                                        <p class="work-bottom-item">＃オリジナル</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- illustration 2 -->
+                            <div class="work-item">
+                                <div class="img-contain">
+                                    <img src="" alt="Web作品">
+                                    <a href="works.html" class="btn-work">View more　→</a>
+                                </div>
+
+                                <div class="work-info">
+                                    <div class="work-kind">                                        
+                                        <p><time datetime="2026-10"></time>-</p>
+                                        <p>Illustration</p>
+                                    </div>
+                                    <h3>coming soon</h3>
+                                    <div class="work-bottom">
+                                        <p class="work-bottom-item">＃オリジナル</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- contact -->
+                    <section class="contact" id="contact">
+                        <h2>Contact</h2>
+
+                        <div class="paper-con">
+                            <div class="contact-wrap">
+                                <div class="greet-contain">
+                                    <div class="greet-item">
+                                        <h4>ご挨拶</h4>
+                                        <p>私のポートフォリオをご覧いただきありがとうございました。</p>
+                                        <p>少しでも印象に残ったのであれば幸いです。</p>
+                                        <p>ご連絡がありましたら下記メールまたはお問い合わせフォームよりお願いいたします。</p>
+                                        <p>ご返信には最大１週間ほどお時間をいただきます。</p>
+                                    </div>
+
+                                    <div class="greet-img">
+                                        <img src="images/greetpanda.png" alt="おじぎぱんだ">
+                                    </div>
+                                </div>
+
+                                <div class="form">
+                                    <div class="form-item">
+                                        <h4>メールでお問い合わせ</h4>
+                                        <a href="mailto:nartsailor@gmail.com" class="btn-mail">nartsailor@gmail.com</a>                                
+                                    </div>          
+                                    <h4>お問い合わせフォーム</h4>
+                                    <p class="form-note">１週間以内に返事がない、またはフォームから送信ができない場合は<br>
+                                    お手数ですがメールに直接ご連絡いただけますと幸いです。</p>
+
+                                    <form class="form-contain">
+                                        <label>
+                                            <span class="contact-word">団体名（必須）</span>
+                                            <input type="text" name="group" required>
+                                        </label>
+                                        <label>
+                                            <span class="contact-word">お名前（必須）</span>
+                                            <input type="text" name="name" required>
+                                        </label>
+                                        <label>
+                                            <span class="contact-word">mail（必須）</span>
+                                            <input type="email" name="mail" required>
+                                        </label>
+                                        <label>
+                                            <span class="contact-word">お問い合わせ内容</span>
+                                            <textarea name="message"></textarea>
+                                        </label>
+
+                                        <button type="submit" class="btn-form">送信</button>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <a href="#home" class="btn-top">Back to top <span>↑</span></a>
+
+                    <!-- footer -->
+                    <footer>
+                        <p class="copy">&copy; kosh</p>
+                    </footer>
+                </main>
+            </div>
+        </div>
+
+        <script>
+            // スマホメニューを押したら閉じる
+            const menu = document.querySelector("#menu-toggle");
+            const links = document.querySelectorAll(".nav-sp a");
+
+            links.forEach(function(link){
+                link.addEventListener("click", function(){
+                    menu.checked = false;
+                });
+            });
+
+            // PCのナビ：表示中のセクションを青くする
+            const pcLinks = document.querySelectorAll(".nav-pc a");
+            function activeMenu(){
+                let current = pcLinks[0];
+
+                pcLinks.forEach(function(link){
+                    const href = link.getAttribute("href");
+
+                    if(!href.startsWith("#")){
+                        return;
+                    }
+
+                    const section = document.querySelector(href);
+
+                    if(section && section.getBoundingClientRect().top <= 120){
+                        current = link;
+                    }
+                });
+
+                pcLinks.forEach(function(link){
+                    link.classList.remove("active");
+                });
+                current.classList.add("active");
+            }
+
+            window.addEventListener("scroll", activeMenu);
+            activeMenu();
+        </script>
+    </body>
+</html>

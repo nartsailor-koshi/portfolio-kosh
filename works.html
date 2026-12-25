@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>kosh. | works</title>
+        <meta name="description" content="越田成美のポートフォリオ">
+
+        <!-- font -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Kosugi+Maru&family=Paytone+One&display=swap" rel="stylesheet">
+
+        <link rel="icon" href="images/logo2.png">
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/works.css">
+        <script src="js/script.js" defer></script>
+    </head>
+
+    <body>
+        <div class="back">
+            <!-- header-sp -->
+            <header class="header-sp">
+                <div class="logo-sp">
+                    <a href="index.html#home"><img src="images/logo1.webp" alt="ロゴ"></a>
+                </div>
+
+                <input type="checkbox" id="menu-toggle" aria-label="メニューを開閉">
+                <label for="menu-toggle" class="menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+
+                <nav class="nav-sp">
+                    <ul>
+                        <li><a href="index.html#home"><img src="images/home.png" alt="home">Home</a></li>
+                        <li><a href="index.html#profile"><img src="images/profile.png" alt="profile">Profile</a></li>
+                        <li>
+                            <div class="work-nav-row">
+                                <a href="#works" class="active" aria-current="page">
+                                    <img src="images/works.png" alt="works">Works
+                                </a>
+                                <button type="button" class="sub-toggle"
+                                    aria-expanded="false"
+                                    aria-label="Worksメニューを開閉"
+                                    aria-controls="sub-nav-sp">
+                                    ▼
+                                </button>
+                            </div>
+                            <ul class="sub-nav" id="sub-nav-sp" hidden>
+                                <li class="sub-nav-li"><a href="#webdesign">Web design</a></li>
+                                <li class="sub-nav-li"><a href="#graphic">Graphic</a></li>
+                                <li class="sub-nav-li"><a href="#illustration">Illustration</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="index.html#contact"><img src="images/contact.png" alt="contact">Contact</a></li>
+                    </ul>
+                </nav>
+            </header>
+
+            <div class="layout">
+                <!-- header-pc -->
+                <aside class="header-pc">
+                    <div class="paper-nav">
+                        <div class="logo-pc">
+                            <a href="index.html#home">
+                                <img src="images/logo1.webp" alt="ロゴ">
+                                NARUMI<br>KOSHIDA
+                            </a>
+                        </div>
+
+                        <nav class="nav-pc">
+                            <ul>
+                                <li><a href="index.html#home"><img src="images/home.png" alt=""><span>Home</span></a></li>
+                                <li><a href="index.html#profile"><img src="images/profile.png" alt=""><span>Profile</span></a></li>
+                                <li>
+                                    <div class="work-nav-row">
+                                        <a href="#works" class="active" aria-current="page">
+                                            <img src="images/works.png" alt="works">
+                                            <span>Works</span>
+                                        </a>
+
+                                        <button type="button" class="sub-toggle"
+                                            aria-expanded="true"
+                                            aria-label="Worksメニューを開閉"
+                                            aria-controls="sub-nav-pc">
+                                            ▼
+                                        </button>
+                                    </div>
+                                    <ul class="sub-nav" id="sub-nav-pc">
+                                        <li class="sub-nav-li"><a href="#webdesign"><span>Web design</span></a></li>
+                                        <li class="sub-nav-li"><a href="#graphic"><span>Graphic</span></a></li>
+                                        <li class="sub-nav-li"><a href="#illustration"><span>Illustration</span></a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="index.html#contact"><img src="images/contact.png" alt=""><span>Contact</span></a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                </aside>
+
+                <main class="content-pc">
+                    <!-- work page -->
+                    <div class="works-page" id="works">
+                        <h1 class="work-h1">works</h1>
+                        <p class="work-h1-bottom">(制作実績)</p>
+                        <div class="line-contain">
+                            <div class="line-track">
+
+                                <div class="line-group">
+                                    <div class="line-item">
+                                        <img src="images/kanioniline.webp" alt="かにおにライン">
+                                    </div>
+                                    <div class="line-item">
+                                        <img src="images/kanioniline.webp" alt="">
+                                    </div>
+                                </div>
+
+                                <div class="line-group" aria-hidden="true">
+                                    <div class="line-item">
+                                        <img src="images/kanioniline.webp" alt="">
+                                    </div>
+                                    <div class="line-item">
+                                        <img src="images/kanioniline.webp" alt="">
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <!-- Web design -->
+                        <section class="work-section" id="webdesign">
+                            <h2 class="work-h2">Web design</h2>
+
+                            <!-- web 1 -->
+                            <article class="detail" id="spice-slow">
+
+                                <!-- 作品紹介 -->
+                                <div class="detail-contain">
+                                    <div class="detail-img detail-photo">
+                                        <img src="images/spiceslow.jpg" alt="spiceslow">
+                                    </div>
+
+                                    <div class="detail-info">
+                                        <h3 class="detail-h3">SPICE &amp; SLOW</h3>
+
+                                        <!-- 制作データ -->
+                                        <div class="data-contain">
+                                            <div class="data-item">
+                                                <p class="data-name">題材</p>
+                                                <p class="data-text">架空のカフェサイト</p>
+                                            </div>
+                                            <div class="data-item">
+                                                <p class="data-name">制作期間</p>
+                                                <p class="data-text">約2週間</p>
+                                            </div>
+                                            
+
+                                            <!-- カラーパレット -->
+                                            <div class="data-bottom">
+                                                <p class="data-name">カラーパレット</p>
+                                                <ul class="color-contain">
+                                                    <li class="color-item">
+                                                        <span class="color1"></span>
+                                                        <small>#FFF4E6</small>
+                                                    </li>
+                                                    <li class="color-item">
+                                                        <span class="color2"></span>
+                                                        <small>#49352C</small>
+                                                    </li>
+                                                    <li class="color-item">
+                                                        <span class="color3"></span>
+                                                        <small>#C5522E</small>
+                                                    </li>
+                                                    <li class="color-item">
+                                                        <span class="color4"></span>
+                                                        <small>#236340</small>
+                                                    </li>
+                                                    <li class="color-item">
+                                                        <span class="color5"></span>
+                                                        <small>#E5A52D</small>
+                                                    </li>
+                                                </ul>
+                                            </div>
+
+                                            <div class="data-bottom">
+                                                <p class="data-name">制作範囲</p>
+                                                <ul class="tag-contain">
+                                                    <li>＃デザイン</li>
+                                                    <li>＃コーディング</li>
+                                                </ul>
+                                            </div>
+                                            <div class="data-bottom site-data">
+                                                <p class="data-name">Web site</p>
+                                                <a href="サイトのURL" class="site-link" target="_blank" rel="noopener noreferrer"> 
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Concept -->
+                                <section class="concept">
+                                    <h4 class="detail-h4">Concept</h4>
+
+                                    <div class="concept-text">
+                                        <p class="concept-word"><span>スパイス香る、私のごほうび時間</span></p>
+                                        <p>自分が好きなスパイスカレーの香りや温かさ、カフェで過ごすひとときがごほうびになる空間を、Webでも感じられるようなサイトを目指しました。</p>
+                                    </div>
+
+                                    <div class="concept-contain">
+                                        <div class="concept-item target-item">
+                                            <div class="target-text">
+                                                <h5>ターゲット層</h5>
+                                                <p class="target-title">20〜40代のシングル・カップル</p>
+                                                <p>スパイスカレーやカフェが好きで、ゆっくりと食事やカフェ時間を楽しみたい人。</p>
+                                            </div>
+                                        </div>
+                                        <div class="concept-item">
+                                            <h5>デザインポイント</h5>
+                                            <ul class="detail-list">
+                                                <li>スパイスカレーカフェらしい暖かな色合いとデザイン</li>
+                                                <li>カフェで過ごす心地よさ・ゆったりした時間の雰囲気</li>
+                                                <li>メニューやアクセスなどをすぐに見つけられる分かりやすい構成</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </section>
+
+                               
+
+                                <!-- Reflection -->
+                                <section class="review">
+                                    <h4 class="detail-h4">Reflection</h4>
+                                    <div class="review-contain">
+                                        <ul class="detail-list">
+                                            <li>写真のトーンや余白のバランスを、より多くの画面サイズで検証したい。</li>
+                                            <li>今後はユーザーを想定した導線の検証や、アクセシビリティの配慮にも取り組みたい。</li>
+                                        </ul>
+                                        <img class="review-img" src="images/panda.png" alt="">
+                                    </div>
+                                </section>
+                            </article>
+                            <!-- web 1 ここまで -->
+                            <!-- 作品を追加するときは detail をコピー -->
+                        </section>
+
+                        <!-- Graphic -->
+                        <section class="work-section" id="graphic">
+                            <h2 class="work-h2">Graphic</h2>
+                            <article class="detail" id="christmas">
+
+                                <!-- 作品紹介 -->
+                                <div class="detail-contain">
+                                    <div class="detail-img detail-photo">
+                                        <img src="images/christmas.webp" alt="クリスマスポスター">
+                                    </div>
+
+                                    <div class="detail-info">
+                                        <h3 class="detail-h3 graphic-h3">店内ポスター</h3>
+
+                                        <!-- 制作データ -->
+                                        <div class="data-contain">
+                                            <div class="data-item">
+                                                <p class="data-name">題材</p>
+                                                <p class="data-text">洋服屋さんの<br>クリスマスセール宣伝<br>店内ポスター</p>
+                                            </div>
+                                            <div class="data-item">
+                                                <p class="data-name">制作期間</p>
+                                                <p class="data-text">2日</p>
+                                            </div>
+                                        
+                                            <!-- カラーパレット -->
+                                            <div class="data-bottom">
+                                                <p class="data-name">カラーパレット</p>
+                                                <ul class="color-contain">
+                                                    <li class="color-item">
+                                                        <span class="color1"></span>
+                                                        <small>#FFF4E6</small>
+                                                    </li>
+                                                    <li class="color-item">
+                                                        <span class="color2"></span>
+                                                        <small>#49352C</small>
+                                                    </li>
+                                                    <li class="color-item">
+                                                        <span class="color3"></span>
+                                                        <small>#C5522E</small>
+                                                    </li>
+                                                    <li class="color-item">
+                                                        <span class="color4"></span>
+                                                        <small>#236340</small>
+                                                    </li>
+                                                    <li class="color-item">
+                                                        <span class="color5"></span>
+                                                        <small>#E5A52D</small>
+                                                    </li>
+                                                </ul>
+                                            </div>
+
+                                            <div class="data-bottom">
+                                                <p class="data-name">制作範囲</p>
+                                                <ul class="tag-contain">
+                                                    <li>＃デザイン</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                        </section>
+
+                        <!-- Illustration -->
+                        <section class="work-section" id="illustration">
+                            <h2 class="work-h2">Illustration</h2>
+                            <div class="work-ready">
+                                <p>イラスト作品を準備中です。</p>
+                            </div>
+                        </section>
+
+                        <a href="#works" class="btn-top">Back to top <span>↑</span></a>
+                    </div>
+
+                    <!-- footer -->
+                    <footer>
+                        <p class="copy">&copy; kosh</p>
+                    </footer>
+                </main>
+            </div>
+        </div>
+
+        <script>
+            // スマホメニューを押したら閉じる
+            const menu = document.querySelector("#menu-toggle");
+            const links = document.querySelectorAll(".nav-sp a");
+
+            links.forEach(function(link){
+                link.addEventListener("click", function(){
+                    menu.checked = false;
+                });
+            });
+
+            
+            // 開いているカテゴリーの文字を青くする
+            function activeCategory(){
+                let current = location.hash;
+
+                if(current !== "#graphic" && current !== "#illustration" && current !== "#webdesign"){
+                    current = "#webdesign";
+                }
+
+                const subLinks = document.querySelectorAll(".sub-nav-li a");
+
+                subLinks.forEach(function(link){
+                    if(link.getAttribute("href") === current){
+                        link.setAttribute("aria-current", "location");
+                    }else{
+                        link.removeAttribute("aria-current");
+                    }
+                });
+            }
+
+            activeCategory();
+            window.addEventListener("hashchange", activeCategory);
+        </script>
+    </body>
+</html>
